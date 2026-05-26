@@ -4,7 +4,6 @@
  */
 package ec.edu.ups.implementacionbiblioteca.aguilaruzhca.listeners;
 
-import ec.edu.ups.implementacionbiblioteca.aguilaruzhca.ventanas.ConsultaVentana;
 import ec.edu.ups.implementacionbiblioteca.aguilaruzhca.ventanas.DevolucionVentana;
 import ec.edu.ups.implementacionbiblioteca.aguilaruzhca.ventanas.MenuBibliotecarioVentana;
 import ec.edu.ups.implementacionbiblioteca.aguilaruzhca.ventanas.MenuUsuarioVentana;
@@ -51,9 +50,6 @@ public class NavegacionListener implements ActionListener {
                 new DevolucionVentana();
                 break;
 
-            case "CONSULTAS":
-                new ConsultaVentana();
-                break;
         }
     }
 }
